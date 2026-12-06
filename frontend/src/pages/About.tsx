@@ -74,7 +74,7 @@ export default function About() {
         <p className="text-gray-700 dark:text-gray-300 leading-relaxed mt-3">
           I hope you enjoy this product.
         </p>
-        <p className="text-gray-700 dark:text-gray-300 font-medium mt-2">— Matt Gresham</p>
+        <p className="text-gray-700 dark:text-gray-300 font-medium mt-2">— Matt (PyMite6941)</p>
       </div>
     </div>
   )
